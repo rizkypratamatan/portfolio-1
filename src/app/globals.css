@@ -5,13 +5,16 @@
 
 :root {
     --background-100: #000;
+    --neutral-400: #a4a7ae;
     --neutral-800: #252b37;
     --neutral-900: #0a0d12;
     --primary-200: #91ff02;
     --primary-200-rgba: rgba(145, 255, 2, 0.3);
     --primary-400: #1d3300;
     --text-100: #fff;
+    --display-sm: 1.75rem;
     --display-xl: 2.5rem;
+    --display-2xl: 3rem;
     --display-4xl: 5rem;
     --radius-3xl: 1.25rem;
 }
@@ -19,6 +22,7 @@
 @theme inline {
     --border-radius-3xl: var(--radius-3xl);
     --color-background-100: var(--background-100);
+    --color-neutral-400: var(--neutral-400);
     --color-neutral-800: var(--neutral-800);
     --color-neutral-900: var(--neutral-900);
     --color-primary-200: var(--primary-200);
@@ -26,17 +30,46 @@
     --color-primary-400: var(--primary-400);
     --color-text-100: var(--text-100);
     --font-red-hat-display: var(--font-red-hat-display);
+    --text-display-sm: var(--display-sm);
     --text-display-xl: var(--display-xl);
+    --text-display-2xl: var(--display-2xl);
     --text-display-4xl: var(--display-4xl);
 }
 
 @layer base {
+    @keyframes ctyped {
+        0% {
+            opacity: 0;
+        }
+        50% {
+            opacity: 0;
+        }
+        51% {
+            opacity: 1;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+
     body {
         @apply bg-background-100 font-red-hat-display text-text-100;
     }
 }
 
 @layer utilities {
+    .typed {
+        @apply text-xl font-bold text-primary-200;
+    }
+
+    .typed:after {
+        content: '_';
+        animation-duration: 0.9s;
+        animation-iteration-count: infinite;
+        animation-name: ctyped;
+        animation-timing-function: linear;
+    }
+
     .background-100-gradient-linear {
         @apply bg-[linear-gradient(180deg,rgba(0,0,0,0)_-92.59%,#000000_88.93%)];
     }

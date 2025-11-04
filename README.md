@@ -1,3 +1,7 @@
+## Figma Link
+
+https://www.figma.com/design/AqaSConZBo63Qphop8XGiw/Portfolio-8---REP?node-id=8411-143671&p=f&t=2QI6xJNQjE5aLHmg-0
+
 This is a [Next.js](https://nextjs.org) project bootstrapped
 with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 

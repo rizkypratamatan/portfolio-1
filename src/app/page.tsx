@@ -1,20 +1,17 @@
-"use client";
-
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import Hero from "@/components/hero";
-import {motion, useScroll} from "motion/react"
-import React from "react";
+import Services from "@/components/services";
+import React, {Fragment} from "react";
 
 
 const Home: React.FC = () => {
-    const {scrollY} = useScroll();
-
-    return <motion.div>
+    return <Fragment>
         <Header/>
         <Hero/>
+        <Services/>
         <Footer/>
-    </motion.div>;
+    </Fragment>;
 };
 
 export default Home;
