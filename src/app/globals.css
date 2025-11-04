@@ -4,15 +4,24 @@
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 :root {
-
+    --background-100: #000;
+    --primary-200: #91ff02;
+    --primary-400: #1d3300;
+    --text-100: #fff;
+    --neutral-800: #252b37;
 }
 
 @theme inline {
+    --color-background-100: var(--background-100);
+    --color-primary-200: var(--primary-200);
+    --color-primary-400: var(--primary-400);
+    --color-text-100: var(--text-100);
+    --color-neutral-800: var(--neutral-800);
     --font-red-hat-display: var(--font-red-hat-display);
 }
 
 @layer base {
     body {
-        @apply font-red-hat-display;
+        @apply bg-background-100 font-red-hat-display text-text-100;
     }
 }

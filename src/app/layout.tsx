@@ -11,7 +11,7 @@ const redHatDisplay = Red_Hat_Display({
 });
 
 export const metadata: Metadata = {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL ?? '/'),
+    metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL ?? 'http://127.0.0.1:3000'),
     title: process.env.NEXT_PUBLIC_WEBSITE_NAME,
     description: 'Fullstack software engineer specializing in scalable web applications with 13 years of experience across different programming language and proven track record in Rust, Python, React, Kotlin, C#, and PHP.',
     keywords: ['fullstack developer', 'web development', 'frontend developer', 'backend developer', 'reactjs', 'javascript', 'python developer', 'rust developer', 'django developer', 'java developer', 'tailwindcss', 'web design', 'software engineer', 'web app development', 'mobile app development', 'scalable app'],
