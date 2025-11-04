@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root {
+
+}
+
+@theme inline {
+    --font-red-hat-display: var(--font-red-hat-display);
+}
+
+@layer base {
+    body {
+        @apply font-red-hat-display;
+    }
+}
