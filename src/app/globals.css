@@ -10,26 +10,28 @@
     --neutral-900: #0a0d12;
     --primary-200: #91ff02;
     --primary-200-rgba: rgba(145, 255, 2, 0.3);
+    --primary-300: #3a6601;
     --primary-400: #1d3300;
     --text-100: #fff;
     --display-sm: 1.75rem;
     --display-xl: 2.5rem;
     --display-2xl: 3rem;
     --display-4xl: 5rem;
-    --radius-3xl: 1.25rem;
+    --radius-2xxl: 1.25rem;
 }
 
 @theme inline {
-    --border-radius-3xl: var(--radius-3xl);
     --color-background-100: var(--background-100);
     --color-neutral-400: var(--neutral-400);
     --color-neutral-800: var(--neutral-800);
     --color-neutral-900: var(--neutral-900);
     --color-primary-200: var(--primary-200);
     --color-primary-200-rgba: var(--primary-200-rgba);
+    --color-primary-300: var(--primary-300);
     --color-primary-400: var(--primary-400);
     --color-text-100: var(--text-100);
     --font-red-hat-display: var(--font-red-hat-display);
+    --radius-2xxl: var(--radius-2xxl);
     --text-display-sm: var(--display-sm);
     --text-display-xl: var(--display-xl);
     --text-display-2xl: var(--display-2xl);
@@ -75,10 +77,14 @@
     }
 
     .hero-rating {
-        @apply absolute left-[calc(50%-9.875rem)] bottom-1/10 flex flex-col gap-2 w-79 p-5 bg-background-100 border border-neutral-800 rounded-3xl;
+        @apply absolute left-[calc(50%-9.875rem)] bottom-1/10 flex flex-col gap-2 w-79 p-5 bg-background-100 border border-neutral-800 rounded-2xxl;
     }
 
     .hero-button {
         @apply w-75 h-14 bg-primary-200 rounded-full text-neutral-900 font-bold uppercase shadow-[0px_4px_40px_0px_#91FF0266] hover:bg-primary-200/80;
+    }
+
+    .border-0_8 {
+        @apply border-[0.05rem];
     }
 }

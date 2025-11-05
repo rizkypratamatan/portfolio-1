@@ -7,9 +7,9 @@ const About: React.FC = () => {
         <div className="flex flex-col gap-4">
             <h2 className="text-lg text-primary-200 text-center uppercase">About Me</h2>
             <h3 className="relative leading-15 text-display-2xl font-extrabold text-center uppercase">
-                <Image className="absolute left-70 -top-32 -z-10" src="/images/image-about-1.png" width={238} height={178} alt="About Me Image"/>
-                <Image className="absolute right-45 -top-25 -z-10" src="/images/image-about-2.png" width={250} height={187} alt="About Me Image"/>
-                <Image className="absolute right-115 -bottom-10 -z-10" src="/images/image-about-3.png" width={117} height={88} alt="About Me Image"/>
+                <Image className="absolute left-[22%] -top-32 -z-10" src="/images/image-about-1.png" width={238} height={178} alt="About Me Image"/>
+                <Image className="absolute right-[17%] -top-25 -z-10" src="/images/image-about-2.png" width={250} height={187} alt="About Me Image"/>
+                <Image className="absolute right-[34%] -bottom-10 -z-10" src="/images/image-about-3.png" width={117} height={88} alt="About Me Image"/>
                 Crafting Seamless<br/><span className="text-primary-200">High-Performance Web</span><br/>Experiences
             </h3>
         </div>
