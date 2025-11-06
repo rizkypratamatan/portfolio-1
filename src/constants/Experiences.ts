@@ -21,7 +21,7 @@ const Experiences: Type[] = [
     },
     {
         dark: true,
-        src: '/images/avatar.png',
+        src: '/images/avatar-default.png',
         text: [
             'Basic React Knowledge',
             'Inconsistent Design Translation',
