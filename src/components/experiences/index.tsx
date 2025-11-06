@@ -15,7 +15,7 @@ const Experiences: React.FC = () => {
                     <h4 className="text-display-sm font-bold text-center uppercase">{experience.title}</h4>
                     <Image className="mx-auto bg-neutral-900 rounded-full" src={experience.src} width={80} height={80} alt="Avatar"/>
                     {experience.text.map((text, index1) => <Fragment key={index1}>
-                        <ExperienceItem text={text}/>
+                        <ExperienceItem dark={experience.dark} text={text}/>
                         {index1 < experience.text.length - 1 && <div className="border-b border-neutral-800"></div>}
                     </Fragment>)}
                 </div>)}

@@ -1,4 +1,5 @@
 type Type = {
+    dark: boolean;
     src: string;
     text: string[];
     title: string;
@@ -6,6 +7,7 @@ type Type = {
 
 const Experiences: Type[] = [
     {
+        dark: false,
         src: '/images/avatar.png',
         text: [
             'React Expert',
@@ -18,6 +20,7 @@ const Experiences: Type[] = [
         title: 'Working With Me'
     },
     {
+        dark: true,
         src: '/images/avatar.png',
         text: [
             'Basic React Knowledge',

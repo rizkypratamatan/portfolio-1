@@ -3,13 +3,14 @@ import React from "react";
 
 
 type Props = {
+    dark: boolean;
     text: string;
 };
 
-const ExperienceItem: React.FC<Props> = ({text}) => {
+const ExperienceItem: React.FC<Props> = ({dark, text}) => {
     return <div className="flex gap-3">
         <Image src="/images/icons/icon-list-green.png" width={32} height={32} alt="Green List Icon"/>
-        <p className="grow text-xl font-bold">{text}</p>
+        <p className={`${dark ? 'text-neutral-400' : ''} grow text-xl font-bold`}>{text}</p>
     </div>;
 };
 
