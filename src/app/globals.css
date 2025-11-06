@@ -80,7 +80,7 @@
         @apply absolute left-[calc(50%-9.875rem)] bottom-1/10 flex flex-col gap-2 w-79 p-5 bg-background-100 border border-neutral-800 rounded-2xxl;
     }
 
-    .hero-button {
+    .green-light-button {
         @apply w-75 h-14 bg-primary-200 rounded-full text-neutral-900 font-bold uppercase shadow-[0px_4px_40px_0px_#91FF0266] hover:bg-primary-200/80;
     }
 
