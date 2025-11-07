@@ -1,5 +1,5 @@
+import SectionTitle from "@/components/SectionTitle";
 import {Button} from "@/components/ui/button";
-import WorkHeading from "@/components/works/WorkHeading";
 import WorkItem from "@/components/works/WorkItem";
 import WorksConst from "@/constants/Works";
 import Image from "next/image";
@@ -8,7 +8,7 @@ import React, {Fragment} from "react";
 
 const Works: React.FC = () => {
     return <section className="flex flex-col gap-12 px-30 py-20">
-        <WorkHeading/>
+        <SectionTitle title="Working" description="Why Choose Me?"/>
         <div className="flex gap-20">
             {WorksConst.map((work, index) =>
                 <div key={index} className="basis-1/2 flex flex-col gap-8">

@@ -1,4 +1,4 @@
-import ExperienceHeading from "@/components/experiences/ExperienceHeading";
+import SectionTitle from "@/components/SectionTitle";
 import ExperiencesConst from "@/constants/Experiences";
 import Image from "next/image";
 import React, {Fragment} from "react";
@@ -6,7 +6,7 @@ import React, {Fragment} from "react";
 
 const Experience: React.FC = () => {
     return <section className="relative flex flex-col gap-16 px-32 py-20">
-        <ExperienceHeading/>
+        <SectionTitle title="Experience" description="Profesional Work"/>
         <div className="relative grid grid-cols-[1fr_3rem_1fr] gap-16 items-center">
             {ExperiencesConst.map((experience, index) => <Fragment key={index}>
                 {index % 2 === 0 ? <Fragment>
