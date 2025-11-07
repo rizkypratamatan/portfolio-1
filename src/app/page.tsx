@@ -5,6 +5,7 @@ import Header from "@/components/header";
 import Hero from "@/components/hero";
 import Services from "@/components/services";
 import Skills from "@/components/skills";
+import Works from "@/components/works";
 import React, {Fragment} from "react";
 
 
@@ -15,6 +16,7 @@ const Home: React.FC = () => {
         <Services/>
         <About/>
         <Skills/>
+        <Works/>
         <Experiences/>
         <Footer/>
     </Fragment>;

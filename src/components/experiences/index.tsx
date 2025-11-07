@@ -1,27 +1,49 @@
 import ExperienceHeading from "@/components/experiences/ExperienceHeading";
-import ExperienceItem from "@/components/experiences/ExperienceItem";
-import {Button} from "@/components/ui/button";
 import ExperiencesConst from "@/constants/Experiences";
 import Image from "next/image";
 import React, {Fragment} from "react";
 
 
-const Experiences: React.FC = () => {
-    return <section className="flex flex-col gap-12 px-30 py-20">
+const Experience: React.FC = () => {
+    return <section className="relative flex flex-col gap-16 px-32 py-20">
         <ExperienceHeading/>
-        <div className="flex gap-20">
-            {ExperiencesConst.map((experience, index) =>
-                <div key={index} className="basis-1/2 flex flex-col gap-8">
-                    <h4 className="text-display-sm font-bold text-center uppercase">{experience.title}</h4>
-                    <Image className="mx-auto bg-neutral-900 rounded-full" src={experience.src} width={80} height={80} alt="Avatar"/>
-                    {experience.text.map((text, index1) => <Fragment key={index1}>
-                        <ExperienceItem dark={experience.dark} text={text}/>
-                        {index1 < experience.text.length - 1 && <div className="border-b border-neutral-800"></div>}
-                    </Fragment>)}
-                </div>)}
+        <div className="relative grid grid-cols-[1fr_3rem_1fr] gap-16 items-center">
+            {ExperiencesConst.map((experience, index) => <Fragment key={index}>
+                {index % 2 === 0 ? <Fragment>
+                        <div></div>
+                        <div className="flex justify-center items-center size-12 bg-background-100 border border-neutral-800 rounded-full text-primary-200">{index + 1}</div>
+                        <div className="flex flex-col gap-4 p-6 border border-neutral-800 rounded-2xxl">
+                            <div className="flex gap-4 justify-between items-start">
+                                <div className="flex flex-col gap-1">
+                                    <p className="text-lg font-medium text-neutral-400">{experience.year}</p>
+                                    <p className="text-2xl font-bold">{experience.position}</p>
+                                </div>
+                                <Image src={experience.src} width={114} height={48} alt={experience.alt}/>
+                            </div>
+                            <p className="text-neutral-400">{experience.description}</p>
+                        </div>
+                    </Fragment> :
+                    <Fragment>
+                        <div className="flex flex-col gap-4 p-6 border border-neutral-800 rounded-2xxl">
+                            <div className="flex gap-4 justify-between items-start">
+                                <div className="flex flex-col gap-1">
+                                    <p className="text-lg font-medium text-neutral-400">{experience.year}</p>
+                                    <p className="text-2xl font-bold">{experience.position}</p>
+                                </div>
+                                <Image src={experience.src} width={114} height={48} alt={experience.alt}/>
+                            </div>
+                            <p className="text-neutral-400">{experience.description}</p>
+                        </div>
+                        <div className="flex justify-center items-center size-12 bg-background-100 border border-neutral-800 rounded-full text-primary-200">{index + 1}</div>
+                        <div></div>
+                    </Fragment>}
+            </Fragment>)}
+            <div className="absolute left-1/2 -z-10 h-10/12 border-l border-neutral-800"></div>
         </div>
-        <Button className="mx-auto green-light-button">Hire Me</Button>
+        <div className="absolute right-0 bottom-0 size-11.5 bg-primary-400"></div>
+        <div className="absolute right-11.5 bottom-11.5 size-11.5 bg-primary-400"></div>
+        <div className="absolute right-0 bottom-23 size-11.5 bg-primary-400"></div>
     </section>;
 };
 
-export default Experiences;
+export default Experience;
