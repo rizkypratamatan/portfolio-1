@@ -5,6 +5,7 @@ import Faq from "@/components/faq";
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import Hero from "@/components/hero";
+import Popup from "@/components/Popup";
 import Portfolio from "@/components/portfolio";
 import Services from "@/components/services";
 import Skills from "@/components/skills";
@@ -15,6 +16,7 @@ import React, {Fragment} from "react";
 
 const Home: React.FC = () => {
     return <Fragment>
+        <Popup/>
         <Header/>
         <Hero/>
         <Services/>
