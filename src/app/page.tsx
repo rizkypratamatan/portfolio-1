@@ -1,11 +1,13 @@
 import About from "@/components/about";
 import Experiences from "@/components/experiences";
+import Faq from "@/components/faq";
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import Hero from "@/components/hero";
 import Portfolio from "@/components/portfolio";
 import Services from "@/components/services";
 import Skills from "@/components/skills";
+import Testimonials from "@/components/testimonials";
 import Works from "@/components/works";
 import React, {Fragment} from "react";
 
@@ -20,6 +22,8 @@ const Home: React.FC = () => {
         <Works/>
         <Experiences/>
         <Portfolio/>
+        <Testimonials/>
+        <Faq/>
         <Footer/>
     </Fragment>;
 };

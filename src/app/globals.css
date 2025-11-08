@@ -89,4 +89,28 @@
     .border-0_8 {
         @apply border-[0.05rem];
     }
+
+    .faq-item {
+        @apply pb-10 border-b border-neutral-800;
+    }
+
+    .faq-container {
+        @apply flex flex-col gap-6;
+    }
+
+    .faq-item:nth-child(odd) .faq-container {
+        @apply pr-10 border-r border-neutral-800;
+    }
+
+    .faq-item:nth-child(even) .faq-container {
+        @apply pl-10;
+    }
+
+    .faq-item:nth-child(n+2) {
+        @apply pt-10;
+    }
+
+    .faq-item:nth-last-child(-n+2) {
+        @apply border-b-0;
+    }
 }
