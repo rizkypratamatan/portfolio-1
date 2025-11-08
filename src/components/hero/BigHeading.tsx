@@ -15,7 +15,7 @@ const BigHeading: React.FC = () => {
             <p className="w-149.25 text-xl font-medium">Bridging creativity and functionality to deliver stunning,
                 user-friendly web applications</p>
         </div>
-        <Button className="green-light-button">Hire Me</Button>
+        <Button className="w-75 green-light-button">Hire Me</Button>
     </div>;
 };
 

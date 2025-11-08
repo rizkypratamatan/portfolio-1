@@ -20,7 +20,7 @@ const Works: React.FC = () => {
                     </Fragment>)}
                 </div>)}
         </div>
-        <Button className="mx-auto green-light-button">Hire Me</Button>
+        <Button className="w-75 mx-auto green-light-button">Hire Me</Button>
     </section>;
 };
 

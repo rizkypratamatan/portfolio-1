@@ -1,3 +1,4 @@
+import Block from "@/components/Block";
 import Image from "next/image";
 import React from "react";
 
@@ -16,9 +17,7 @@ const About: React.FC = () => {
         <p className="w-249 mx-auto text-neutral-400 text-center">I love turning designs into interactive,
             high-performance websites. With a keen eye for detail and a deep understanding of frontend technologies, I
             create smooth and visually appealing user experiences.</p>
-        <div className="absolute left-0 bottom-0 size-11.5 bg-primary-400"></div>
-        <div className="absolute left-11.5 bottom-11.5 size-11.5 bg-primary-400"></div>
-        <div className="absolute left-0 bottom-23 size-11.5 bg-primary-400"></div>
+        <Block first="left-0 bottom-0" second="left-11.5 bottom-11.5" third="left-0 bottom-23"/>
     </section>;
 };
 

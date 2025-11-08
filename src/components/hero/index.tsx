@@ -1,6 +1,6 @@
+import Block from "@/components/Block";
 import BigHeading from "@/components/hero/BigHeading";
 import BigProfile from "@/components/hero/BigProfile";
-import SquareIcon from "@/components/hero/SquareIcon";
 import React from "react";
 
 
@@ -10,7 +10,7 @@ const Hero: React.FC = () => {
         <div className="absolute left-1/2 w-0 h-full border-l border-neutral-800"></div>
         <BigProfile/>
         <BigHeading/>
-        <SquareIcon/>
+        <Block first="left-0 bottom-0" second="left-11.5 bottom-11.5" third="left-23 bottom-0"/>
     </div>;
 };
 

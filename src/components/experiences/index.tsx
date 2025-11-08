@@ -1,3 +1,4 @@
+import Block from "@/components/Block";
 import SectionTitle from "@/components/SectionTitle";
 import ExperiencesConst from "@/constants/Experiences";
 import Image from "next/image";
@@ -40,9 +41,7 @@ const Experience: React.FC = () => {
             </Fragment>)}
             <div className="absolute left-1/2 -z-10 h-10/12 border-l border-neutral-800"></div>
         </div>
-        <div className="absolute right-0 bottom-0 size-11.5 bg-primary-400"></div>
-        <div className="absolute right-11.5 bottom-11.5 size-11.5 bg-primary-400"></div>
-        <div className="absolute right-0 bottom-23 size-11.5 bg-primary-400"></div>
+        <Block first="right-0 bottom-0" second="right-11.5 bottom-11.5" third="right-0 bottom-23"/>
     </section>;
 };
 

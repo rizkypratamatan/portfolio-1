@@ -3,7 +3,7 @@ import {TypeAnimation} from "react-type-animation";
 
 
 const Logo: React.FC = () => {
-    const name: string = process.env.NEXT_PUBLIC_WEBSITE_NAME ?? '';
+    const name: string = process.env.NEXT_PUBLIC_PROFILE_NAME ?? '';
 
     return <div className="grow flex gap-2 items-center">
         <div className="basis-10 border-b border-text-100"></div>

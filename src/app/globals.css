@@ -83,7 +83,7 @@
     }
 
     .green-light-button {
-        @apply w-75 h-14 bg-primary-200 rounded-full text-neutral-900 font-bold uppercase shadow-[0px_4px_40px_0px_#91FF0266] hover:bg-primary-200/80;
+        @apply h-14 bg-primary-200 rounded-full text-neutral-900 font-bold uppercase shadow-[0px_4px_40px_0px_#91FF0266] hover:bg-primary-200/80;
     }
 
     .border-0_8 {
