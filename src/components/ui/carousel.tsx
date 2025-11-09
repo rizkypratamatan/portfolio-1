@@ -189,9 +189,9 @@ function CarouselPrevious({
             variant={variant}
             size={size}
             className={cn(
-                "absolute size-14 rounded-full",
+                "absolute size-12 rounded-full md:size-14",
                 orientation === "horizontal"
-                    ? "top-[calc(100%+2.5rem)] right-[calc(50%+0.5rem)]"
+                    ? "top-[calc(100%+2.5rem)] right-1/2 -translate-x-1/4"
                     : "-top-12 left-1/2 -translate-x-1/2 rotate-90",
                 className
             )}
@@ -220,9 +220,9 @@ function CarouselNext({
             variant={variant}
             size={size}
             className={cn(
-                "absolute size-14 rounded-full",
+                "absolute size-12 rounded-full md:size-14",
                 orientation === "horizontal"
-                    ? "top-[calc(100%+2.5rem)] left-[calc(50%+0.5rem)]"
+                    ? "top-[calc(100%+2.5rem)] left-1/2 translate-x-1/4"
                     : "-bottom-12 left-1/2 -translate-x-1/2 rotate-90",
                 className
             )}

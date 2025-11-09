@@ -43,7 +43,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({children,}: Readonly<{ children: React.ReactNode }>) {
-    return <html lang="en">
+    return <html lang="en" data-theme="dark">
     <body className={`${redHatDisplay.variable} antialiased`}>
     {children}
     </body>

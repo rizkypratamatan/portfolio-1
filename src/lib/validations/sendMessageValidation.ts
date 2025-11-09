@@ -1,0 +1,8 @@
+import {z} from "zod";
+
+
+export const sendMessageValidation = z.object({
+    email: z.email(),
+    message: z.string().trim().min(10, {message: 'Message must be at least 10 characters'}),
+    name: z.string().trim().min(3, {message: 'Name must be at least 3 characters'})
+});

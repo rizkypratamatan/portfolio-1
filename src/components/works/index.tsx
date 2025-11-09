@@ -7,16 +7,16 @@ import React, {Fragment} from "react";
 
 
 const Works: React.FC = () => {
-    return <section className="flex flex-col gap-12 px-30 py-20">
+    return <section className="flex flex-col gap-6 px-4 py-10 md:gap-12 md:px-30 md:py-20">
         <SectionTitle title="Working" description="Why Choose Me?"/>
-        <div className="flex gap-20">
+        <div className="flex flex-col gap-6 md:gap-20 lg:flex-row">
             {WorksConst.map((work, index) =>
-                <div key={index} className="basis-1/2 flex flex-col gap-8">
-                    <h4 className="text-display-sm font-bold text-center uppercase">{work.title}</h4>
-                    <Image className="mx-auto bg-neutral-900 rounded-full" src={work.src} width={80} height={80} alt="Avatar"/>
+                <div key={index} className="work">
+                    <h4 className="text-xl font-bold text-center uppercase md:text-display-sm">{work.title}</h4>
+                    <Image className="size-15 mx-auto bg-neutral-900 rounded-full md:size-20" src={work.src} width={80} height={80} alt="Avatar"/>
                     {work.text.map((text, index1) => <Fragment key={index1}>
                         <WorkItem dark={work.dark} text={text}/>
-                        {index1 < work.text.length - 1 && <div className="border-b border-neutral-800"></div>}
+                        <div className="border-b border-neutral-800"></div>
                     </Fragment>)}
                 </div>)}
         </div>

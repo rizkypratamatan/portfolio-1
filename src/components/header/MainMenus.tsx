@@ -5,9 +5,9 @@ import React from "react";
 
 const MainMenus: React.FC = () => {
     return <nav>
-        <ul className="flex gap-8">
+        <ul className="hidden gap-8 lg:flex">
             {MainMenusConst.map((mainMenu, index) =>
-                <MainMenuItem key={index} href={mainMenu.href} text={mainMenu.text}/>)}
+                <MainMenuItem key={index} mobile={false} href={mainMenu.href} text={mainMenu.text}/>)}
         </ul>
     </nav>;
 };

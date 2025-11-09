@@ -4,17 +4,18 @@
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 :root {
-    --background-100: #000;
-    --neutral-25: #fdfdfd;
-    --neutral-400: #a4a7ae;
+    --background-100: #fff;
+    --neutral-25: #0d0d0d;
+    --neutral-400: #54575e;
     --neutral-800: #252b37;
     --neutral-900: #0a0d12;
     --primary-200: #91ff02;
     --primary-200-rgba: rgba(145, 255, 2, 0.3);
     --primary-300: #3a6601;
     --primary-400: #1d3300;
-    --text-100: #fff;
+    --text-100: #000;
     --display-sm: 1.75rem;
+    --display-md: 2rem;
     --display-xl: 2.5rem;
     --display-2xl: 3rem;
     --display-4xl: 5rem;
@@ -35,9 +36,25 @@
     --font-red-hat-display: var(--font-red-hat-display);
     --radius-2xxl: var(--radius-2xxl);
     --text-display-sm: var(--display-sm);
+    --text-display-md: var(--display-md);
     --text-display-xl: var(--display-xl);
     --text-display-2xl: var(--display-2xl);
     --text-display-4xl: var(--display-4xl);
+}
+
+:root[data-theme='dark'] {
+    --background-100: #000;
+    --neutral-25: #fdfdfd;
+    --neutral-400: #a4a7ae;
+    --neutral-800: #252b37;
+    --neutral-900: #0a0d12;
+    --text-100: #fff;
+    --display-sm: 1.75rem;
+    --display-md: 2rem;
+    --display-xl: 2.5rem;
+    --display-2xl: 3rem;
+    --display-4xl: 5rem;
+    --radius-2xxl: 1.25rem;
 }
 
 @layer base {
@@ -56,6 +73,10 @@
         }
     }
 
+    html {
+        scroll-behavior: smooth;
+    }
+
     body {
         @apply bg-background-100 font-red-hat-display text-text-100;
     }
@@ -63,7 +84,7 @@
 
 @layer utilities {
     .typed {
-        @apply text-xl font-bold text-primary-200;
+        @apply font-bold text-primary-200 md:text-xl;
     }
 
     .typed:after {
@@ -75,19 +96,31 @@
     }
 
     .background-100-gradient-linear {
-        @apply bg-[linear-gradient(180deg,rgba(0,0,0,0)_-92.59%,#000000_88.93%)];
+        @apply bg-[linear-gradient(180deg,rgba(255,255,255,0)_-92.59%,rgba(255,255,255,0.6)_88.93%)] dark:bg-[linear-gradient(180deg,rgba(0,0,0,0)_-92.59%,#000000_88.93%)];
     }
 
     .hero-rating {
-        @apply absolute left-[calc(50%-9.875rem)] bottom-1/10 flex flex-col gap-2 w-79 p-5 bg-background-100 border border-neutral-800 rounded-2xxl;
+        @apply absolute left-1/2 bottom-0 flex flex-col gap-2 w-79 max-w-[calc(100%-2rem)] p-5 bg-background-100 border border-neutral-800 rounded-2xxl -translate-x-1/2 md:bottom-1/10;
     }
 
     .green-light-button {
-        @apply h-14 bg-primary-200 rounded-full text-neutral-900 font-bold uppercase shadow-[0px_4px_40px_0px_#91FF0266] hover:bg-primary-200/80;
+        @apply h-12 bg-primary-200 rounded-full text-sm text-neutral-900 font-bold uppercase shadow-[0px_4px_40px_0px_#91FF0266] hover:bg-primary-200/80 md:h-14 md:text-base;
     }
 
     .border-0_8 {
         @apply border-[0.05rem];
+    }
+
+    .work {
+        @apply flex flex-col gap-6 md:basis-1/2 md:gap-8;
+    }
+
+    .work div:last-child {
+        @apply lg:hidden;
+    }
+
+    .work:nth-child(2) div:last-child {
+        @apply hidden;
     }
 
     .faq-item {
@@ -95,22 +128,30 @@
     }
 
     .faq-container {
-        @apply flex flex-col gap-6;
+        @apply flex flex-col gap-2 md:gap-6;
     }
 
     .faq-item:nth-child(odd) .faq-container {
-        @apply pr-10 border-r border-neutral-800;
+        @apply border-neutral-800 sm:pr-10 sm:border-r;
     }
 
     .faq-item:nth-child(even) .faq-container {
-        @apply pl-10;
+        @apply sm:pl-10;
     }
 
     .faq-item:nth-child(n+2) {
+        @apply pt-10 sm:pt-0;
+    }
+
+    .faq-item:nth-child(n+3) {
         @apply pt-10;
     }
 
     .faq-item:nth-last-child(-n+2) {
+        @apply sm:border-b-0;
+    }
+
+    .faq-item:last-child {
         @apply border-b-0;
     }
 }

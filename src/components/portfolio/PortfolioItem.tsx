@@ -8,10 +8,10 @@ type Props = {
 };
 
 const PortfolioItem: React.FC<Props> = ({children, name, description}) => {
-    return <div className="flex flex-col gap-4">
+    return <div className="flex flex-col gap-3 md:gap-4">
         {children}
-        <h4 className="text-2xl font-bold">{name}</h4>
-        <p className="text-neutral-400">{description}</p>
+        <h4 className="text-xl font-bold md:text-2xl">{name}</h4>
+        <p className="text-sm text-neutral-400 md:text-base">{description}</p>
     </div>;
 };
 

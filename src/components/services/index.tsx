@@ -5,9 +5,9 @@ import React from "react";
 
 
 const Services: React.FC = () => {
-    return <section className="flex flex-col gap-16 p-30">
+    return <section className="flex flex-col gap-16 px-4 py-10 md:p-30">
         <ServiceHeading/>
-        <div className="flex gap-10 justify-between">
+        <div className="flex flex-col gap-10 justify-between lg:flex-row">
             {ServicesConst.map((service, index) =>
                 <ServiceItem key={index} number={service.number} heading={service.heading} description={service.description}/>)}
         </div>
