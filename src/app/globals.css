@@ -9,7 +9,7 @@
     --neutral-400: #54575e;
     --neutral-800: #252b37;
     --neutral-900: #0a0d12;
-    --primary-200: #91ff02;
+    --primary-200: #3a6601;
     --primary-200-rgba: rgba(145, 255, 2, 0.3);
     --primary-300: #3a6601;
     --primary-400: #1d3300;
@@ -96,7 +96,7 @@
     }
 
     .background-100-gradient-linear {
-        @apply bg-[linear-gradient(180deg,rgba(255,255,255,0)_-92.59%,rgba(255,255,255,0.6)_88.93%)] dark:bg-[linear-gradient(180deg,rgba(0,0,0,0)_-92.59%,#000000_88.93%)];
+        @apply bg-[linear-gradient(180deg,rgba(255,255,255,0)_-92.59%,#ffffff_88.93%)] dark:bg-[linear-gradient(180deg,rgba(0,0,0,0)_-92.59%,#000000_88.93%)];
     }
 
     .hero-rating {
